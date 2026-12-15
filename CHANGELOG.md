@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.12](https://github.com/remarkablemark/setup-htmlq/compare/v3.0.11...v3.0.12) (2026-12-15)
+
+
+### Build System
+
+* **deps:** bump semver from 7.7.4 to 7.8.6 ([#1051](https://github.com/remarkablemark/setup-htmlq/issues/1051)) ([11227e2](https://github.com/remarkablemark/setup-htmlq/commit/11227e2c1b813e66737ed7429e30f896c523be80))
+
 ## [3.0.11](https://github.com/remarkablemark/setup-htmlq/compare/v3.0.10...v3.0.11) (2026-10-30)
 
 
